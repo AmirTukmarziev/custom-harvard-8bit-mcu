@@ -11,7 +11,7 @@ A custom-designed 8-bit Harvard-architecture microcontroller prototyped in **Dig
 
 ## Key Specifications
 
-* **Architecture:** 8-bit Harvard (separate instruction and data memories)
+* **Architecture:** 8-bit Harvard
 * **Memory:** 256 bytes ROM + 256 bytes RAM
 * **Registers:** 4 general-purpose 8-bit registers
 * **Instruction Set (ISA):** 16 core instructions (2-byte fixed width)
